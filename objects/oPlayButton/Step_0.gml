@@ -19,7 +19,7 @@ if(mouse_check_button_released(mb_left)){
 
 if(countDown > 0){
 	countDown -= 1;
-	if (countDown == 0) room_goto(rCutscene);
+	if (countDown == 0) room_goto(rTutorialScreen);
 }
 
 image_xscale = lerp(image_xscale,targetSize,0.3);

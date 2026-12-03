@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"BaseballBGM",
+  "%Name":"mTutorialMusic",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,9 +10,9 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":44.65517,
+  "duration":14.769229,
   "exportDir":"",
-  "name":"BaseballBGM",
+  "name":"mTutorialMusic",
   "parent":{
     "name":"Music",
     "path":"folders/Sounds/Music.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"BaseballBGM.wav",
-  "volume":1.0,
+  "soundFile":"mTutorialMusic.wav",
+  "volume":0.2,
 }

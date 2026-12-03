@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"mUnsureForNowMusic",
+  "%Name":"mBaseballBGM",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,9 +10,9 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":16.225964,
+  "duration":44.137913,
   "exportDir":"",
-  "name":"mUnsureForNowMusic",
+  "name":"mBaseballBGM",
   "parent":{
     "name":"Music",
     "path":"folders/Sounds/Music.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"mUnsureForNowMusic.wav",
+  "soundFile":"mBaseballBGM.wav",
   "volume":1.0,
 }

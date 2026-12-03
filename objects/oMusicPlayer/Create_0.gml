@@ -1,1 +1,1 @@
-musicVar = audio_play_sound(music,1,false);
+musicVar = audio_play_sound(music,1,true);
