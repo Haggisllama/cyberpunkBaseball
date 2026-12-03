@@ -1,0 +1,18 @@
+if(keyboard_check_pressed(ord("1"))){
+	room_goto(rCutscene);	
+}
+if(keyboard_check_pressed(ord("2"))){
+	room_goto(rMenu);	
+}
+if(keyboard_check_pressed(ord("3"))){
+	room_goto(rTutorialScreen);	
+}
+if(keyboard_check_pressed(ord("4"))){
+	room_goto(rHittingBall);	
+}
+if(keyboard_check_pressed(ord("5"))){
+	room_goto(rBallGameplay);	
+}
+if(keyboard_check_pressed(ord("6"))){
+	room_goto(rVictoryScreen);	
+}

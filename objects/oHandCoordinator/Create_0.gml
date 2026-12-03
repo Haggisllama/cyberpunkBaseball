@@ -11,3 +11,4 @@ lengthOutOfPlayer = 32;
 time = 0;
 flag = false;
 minProgressVal = 0;
+hazard = pointer_null;

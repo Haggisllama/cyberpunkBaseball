@@ -9,10 +9,14 @@ if(holdingSwing){
 		if(progress == 1){
 			instance_create_layer(426.99,0,"Instances",oFallingBaseBall);
 			minProgressVal = 0.5;
+			if(hazard != pointer_null){
+				instance_destroy(hazard);	
+			}
+			progress-=0.01;
 		}
 	}
 	else{
-		progress = clamp(progress+1/200,0,1);	
+		progress = clamp(progress+1/140,0,1);	
 	}
 }
 else{
@@ -30,6 +34,8 @@ if(progress = 1){
 	if (flag == false) {
 	time = 0;
 	flag = true;
+	bat.image_speed = 1;
+	hazard = instance_create_layer(426.99,20,"Instances",oHazardSign);
 	}
 	angleRelToPlayer += 10*sin(1.35*time/60)
 }
