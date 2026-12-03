@@ -1,0 +1,13 @@
+hand1 = instance_create_layer(x,y,"Hands",oHand);
+hand2 = instance_create_layer(x,y,"Hands",oHand);
+bat = instance_create_layer(x,y,"Instances", oBat);
+player = instance_create_layer(x,y,"Instances", oPlayer);
+angleRelToPlayer = 90;
+progress = 0;
+holdingSwing = false;
+playerX = x+10;
+playerY = y-10;
+lengthOutOfPlayer = 32;
+time = 0;
+flag = false;
+minProgressVal = 0;
