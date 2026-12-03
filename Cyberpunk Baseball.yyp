@@ -35,6 +35,7 @@
     {"id":{"name":"oDramaticMenuEffectinator","path":"objects/oDramaticMenuEffectinator/oDramaticMenuEffectinator.yy",},},
     {"id":{"name":"oEnemy","path":"objects/oEnemy/oEnemy.yy",},},
     {"id":{"name":"oFallingBaseBall","path":"objects/oFallingBaseBall/oFallingBaseBall.yy",},},
+    {"id":{"name":"oGameOverHandler","path":"objects/oGameOverHandler/oGameOverHandler.yy",},},
     {"id":{"name":"oGlobalVarsHolder","path":"objects/oGlobalVarsHolder/oGlobalVarsHolder.yy",},},
     {"id":{"name":"oGoToNextRoom","path":"objects/oGoToNextRoom/oGoToNextRoom.yy",},},
     {"id":{"name":"oGuideline","path":"objects/oGuideline/oGuideline.yy",},},
@@ -49,6 +50,7 @@
     {"id":{"name":"oTitle","path":"objects/oTitle/oTitle.yy",},},
     {"id":{"name":"rBallGameplay","path":"rooms/rBallGameplay/rBallGameplay.yy",},},
     {"id":{"name":"rCutscene","path":"rooms/rCutscene/rCutscene.yy",},},
+    {"id":{"name":"rGameOver","path":"rooms/rGameOver/rGameOver.yy",},},
     {"id":{"name":"rHittingBall","path":"rooms/rHittingBall/rHittingBall.yy",},},
     {"id":{"name":"rMenu","path":"rooms/rMenu/rMenu.yy",},},
     {"id":{"name":"rTutorialScreen","path":"rooms/rTutorialScreen/rTutorialScreen.yy",},},
@@ -89,6 +91,7 @@
     {"roomId":{"name":"rBallGameplay","path":"rooms/rBallGameplay/rBallGameplay.yy",},},
     {"roomId":{"name":"rVictoryScreen","path":"rooms/rVictoryScreen/rVictoryScreen.yy",},},
     {"roomId":{"name":"rTutorialScreen","path":"rooms/rTutorialScreen/rTutorialScreen.yy",},},
+    {"roomId":{"name":"rGameOver","path":"rooms/rGameOver/rGameOver.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

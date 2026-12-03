@@ -19,3 +19,5 @@ arrow.image_angle = angle;
 image_angle += 720/60;
 
 x += mvSpeed*cos(degtorad(angle+90));
+
+global.baseBallAngle = angle;
