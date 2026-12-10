@@ -1,27 +1,26 @@
-if(mouse_check_button_pressed(mb_left)){
-	holdingSwing = true;	
+if (flag == false){
+	progress = clamp(progress-0.0075,minProgressVal,1);
+}
+else if(time > 60) {
+	progress = clamp(progress-0.03*extraMult,minProgressVal,1);	
 }
 
-if(holdingSwing){
-	if(!mouse_check_button(mb_left)){
-		holdingSwing = false;	
-		flag = false;
-		if(progress == 1){
-			instance_create_layer(426.99,0,"Instances",oFallingBaseBall);
-			minProgressVal = 0.5;
-			if(hazard != pointer_null){
-				instance_destroy(hazard);	
-			}
-			progress-=0.01;
-		}
-	}
-	else{
-		progress = clamp(progress+1/140,0,1);	
-	}
+if(keyboard_check_pressed(vk_space) && !flag){
+	progress = clamp(progress+0.10,minProgressVal,1);
+	playerTimerPause = false;
 }
-else{
-	progress = clamp(progress-0.03,minProgressVal,1);
+
+if (!playerTimerPause){
+	playerTimer--;	
 }
+
+if (playerTimer == 0 && !flag){
+	flag = true;
+	extraMult = 2;
+	ball = instance_create_layer(426.99,0,"Instances",oFallingBaseBall);
+	ball.success = false;
+}
+
 
 if(progress == 0.5){
 	show_debug_message("Bat x = " + string(bat.x+80*cos(degtorad(bat.image_angle+90))) + " Bat y = " + string(bat.y-80*sin(degtorad(bat.image_angle+90))));
@@ -37,7 +36,14 @@ if(progress = 1){
 	bat.image_speed = 1;
 	hazard = instance_create_layer(426.99,20,"Instances",oHazardSign);
 	}
-	angleRelToPlayer += 10*sin(1.35*time/60)
+}
+
+if(time == 60 && flag == true){
+	instance_create_layer(426.99,0,"Instances",oFallingBaseBall);
+	minProgressVal = 0.5;
+	if(hazard != pointer_null){
+		instance_destroy(hazard);	
+	}
 }
 
 

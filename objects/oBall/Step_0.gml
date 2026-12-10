@@ -21,3 +21,9 @@ image_angle += 720/60;
 x += mvSpeed*cos(degtorad(angle+90));
 
 global.baseBallAngle = angle;
+whoosh.x = x;
+
+timer--;
+if(timer == 0){
+	room_goto(rVictoryScreen);	
+}

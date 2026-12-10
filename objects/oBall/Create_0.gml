@@ -5,3 +5,5 @@ arrow = instance_create_layer(x,y,"BelowBall",oArrow);
 mvSpeed = 10;
 global.baseBallAngle = 0;
 global.baseBallSpeed = 2;
+whoosh = instance_create_layer(x,y+16,"Instances",oWhoosh);
+timer = 60*60;
