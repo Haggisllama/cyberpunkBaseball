@@ -1,17 +1,17 @@
-timeBetweenWaves--;
+timeBetweenWaves--; //increment time
 
-if(timeBetweenWaves == 0){
-	waveType = irandom(3);
-	show_debug_message(waveType);
+if(timeBetweenWaves == 0){ //if enough time has passed
+	waveType = irandom(3); //choose a wave type to spawn
+	show_debug_message(waveType); //debug
 	
-	switch(waveType){
-		case waveTypes.GRATER:
+	switch(waveType){ //depending on the wavetype
+		case waveTypes.GRATER: //spawn enemies every 2 slots offset by a random amount
 			offset = irandom(1);
 			for(var i = offset;i < array_length(spawnArray); i+=2){
 				instance_create_layer(spawnArray[i],-32,"Enemies",oEnemy);	
 			}
 			break;
-		case waveTypes.TWOWALL:
+		case waveTypes.TWOWALL: //spawn 2 walls of 3 enemies
 			offsetone = irandom(9);
 			offsettwo = irandom(9);
 			while(abs(offsettwo-offsetone) < 3){
@@ -24,7 +24,7 @@ if(timeBetweenWaves == 0){
 				instance_create_layer(spawnArray[i],-32,"Enemies",oEnemy);
 			}
 			break;
-		case waveTypes.RANDOMDIST:
+		case waveTypes.RANDOMDIST: //spawn 5 random enemies
 			var tempArray = [];
 			tempArray[0] = irandom(12);
 			while(array_length(tempArray) <6){
@@ -39,12 +39,12 @@ if(timeBetweenWaves == 0){
 				instance_create_layer(spawnArray[tempArray[i]],-32,"Enemies",oEnemy);
 			}
 			break;
-		case waveTypes.WALL:
+		case waveTypes.WALL: //spawn 1 wall of 6 enemies
 			offset = irandom(7);
 			for(var i = offset;i <= offset+5;i++){
 				instance_create_layer(spawnArray[i],-32,"Enemies",oEnemy);
 			}
 			break;
 	}
-	timeBetweenWaves = 80;
+	timeBetweenWaves = 80; //reset timer
 }
